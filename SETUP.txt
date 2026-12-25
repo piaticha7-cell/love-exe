@@ -1,0 +1,21 @@
+LOVE.exe — คู่มือเปิดใช้งานออนไลน์
+
+เว็บนี้ใช้ Firebase Realtime Database เพื่อให้คนสองเครื่องเห็นห้องและคำตอบร่วมกัน
+
+1. เข้า https://console.firebase.google.com/ แล้วสร้างโปรเจกต์
+2. เพิ่ม Web App (ไอคอน </>) แล้วคัดลอก firebaseConfig
+3. สร้าง Realtime Database โดยเลือก location asia-southeast1
+4. เปิด index.html ด้วย VS Code แล้วแทนค่า PASTE_API_KEY, PASTE_PROJECT, PASTE_SENDER_ID, PASTE_APP_ID ด้วยค่าจริงจาก Firebase
+5. ใน Realtime Database > Rules ใช้กฎชั่วคราวสำหรับทดสอบเท่านั้น:
+{
+  "rules": {
+    "rooms": {
+      "$room": { ".read": true, ".write": true }
+    }
+  }
+}
+6. อัปโหลด index.html ไป GitHub Repository (โฟลเดอร์หลัก/root) แล้วเปิด Settings > Pages > Deploy from branch > main > /(root)
+7. แชร์ GitHub Pages URL ให้แฟน คนหนึ่งกดสร้างห้อง อีกคนใส่รหัส 6 ตัว
+
+ข้อควรระวัง: กฎตัวอย่างเปิดให้อ่าน/เขียนได้สาธารณะ ใช้ทดสอบชั่วคราวเท่านั้น อย่าเก็บข้อมูลส่วนตัวหรือข้อมูลอ่อนไหว และควรเพิ่มระบบยืนยันตัวตน/กฎความปลอดภัยก่อนใช้จริง
+เกม Love Psychology เป็นคำถามชวนคุย ไม่ใช่แบบทดสอบทางวิทยาศาสตร์ และไม่สามารถวัดว่าใครรักมากกว่ากันได้
