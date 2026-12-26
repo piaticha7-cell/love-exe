@@ -14,7 +14,16 @@
 <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script><script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-database-compat.js"></script>
 <script>
 // นำ Firebase Web App config จาก Firebase Console มาแทนค่าตัวอย่างด้านล่าง
-const firebaseConfig={apiKey:"PASTE_API_KEY",authDomain:"PASTE_PROJECT.firebaseapp.com",databaseURL:"https://PASTE_PROJECT-default-rtdb.asia-southeast1.firebasedatabase.app",projectId:"PASTE_PROJECT",storageBucket:"PASTE_PROJECT.appspot.com",messagingSenderId:"PASTE_SENDER_ID",appId:"PASTE_APP_ID"};
+const firebaseConfig = {
+  apiKey: "AIzaSyDbBhUJ640B2Tp-GgOJwOmlf3fFXou9xiQ",
+  authDomain: "love-exe-21433.firebaseapp.com",
+  databaseURL: "https://love-exe-21433-default-rtdb.firebaseio.com",
+  projectId: "love-exe-21433",
+  storageBucket: "love-exe-21433.firebasestorage.app",
+  messagingSenderId: "354786344404",
+  appId: "1:354786344404:web:be59ecff2894a2b5966a41",
+  measurementId: "G-KSMHY4KP1B"
+};
 const configured=firebaseConfig.apiKey!=="PASTE_API_KEY";let db,room,ref,data,name="",pid=sessionStorage.pid||(sessionStorage.pid="p"+Math.random().toString(36).slice(2,10)),type="",idx=0,chosen=-1,items=[];
 const $=x=>document.getElementById(x);
 const missions=[["ส่งข้อความบอกรักโดยห้ามใช้คำว่า “รัก”","💌"],["ทำหน้าตลกที่สุดแล้วส่งรูปให้แฟนดู","🤪"],["บอก 3 อย่างที่ชอบในตัวอีกฝ่าย","🥰"],["เต้นท่าประหลาด 15 วินาที","🕺"],["เล่าความทรงจำที่ทำให้ยิ้มได้ที่สุดในปีนี้","📸"],["ให้แฟนเลือกเพลงแทนความสัมพันธ์ของเรา","🎵"],["กอดกัน 30 วินาทีโดยไม่พูดอะไร","🫂"],["พูดประโยคจีบแฟนให้เขินที่สุด","😳"],["วางแผนเดตครั้งต่อไปภายใน 1 นาที","🗓️"],["เลียนแบบท่าทางประจำตัวของแฟน","😂"]];
